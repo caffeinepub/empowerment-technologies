@@ -1,0 +1,37 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-24T05:24:57.455Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Update the campaign video YouTube URL in campaignContent.ts to use video ID 'voPkttQKe70' (full URL: https://youtu.be/voPkttQKe70?si=ssfN5ispJsDqjANj)",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/content/campaignContent.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/content/campaignContent.ts"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/content/campaignContent.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

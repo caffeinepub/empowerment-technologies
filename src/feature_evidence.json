@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-campaign-video-youtube-url-in-campaigncontent-ts-to-use-video-id-vopkttqke70-full-url-https-youtu-be-vopkttqke70-si-ssfn5ispjsdqjanj",
+      "featureTitle": "Update the campaign video YouTube URL in campaignContent.ts to use video ID 'voPkttQKe70' (full URL: https://youtu.be/voPkttQKe70?si=ssfN5ispJsDqjANj)",
+      "files": [
+        "frontend/src/content/campaignContent.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

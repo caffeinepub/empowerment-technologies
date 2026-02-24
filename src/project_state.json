@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-update-the-campaign-video-youtube-url-in-campaigncontent-ts-to-use-video-id-vopkttqke70-full-url-https-youtu-be-vopkttqke70-si-ssfn5ispjsdqjanj",
+      "title": "Update the campaign video YouTube URL in campaignContent.ts to use video ID 'voPkttQKe70' (full URL: https://youtu.be/voPkttQKe70?si=ssfN5ispJsDqjANj)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Use YouTube video voPkttQKe70 for campaign video",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Update campaign video to YouTube video voPkttQKe70",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

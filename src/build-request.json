@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Update campaign video to YouTube video voPkttQKe70",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update the campaign video YouTube URL in campaignContent.ts to use video ID 'voPkttQKe70' (full URL: https://youtu.be/voPkttQKe70?si=ssfN5ispJsDqjANj)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "https://youtu.be/voPkttQKe70?si=ssfN5ispJsDqjANj\n\nuse this for campaign video"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The campaignVideo object in campaignContent.ts uses video ID 'voPkttQKe70'",
+        "The video embed on MultimediaVideoPage displays the new YouTube video",
+        "The video embed on HomePage displays the new YouTube video"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the EmbeddedVideo component structure or functionality",
+    "Preserve all existing campaign content except the video URL"
+  ],
+  "nonGoals": [
+    "Changing video player styling or behavior",
+    "Adding new video metadata fields",
+    "Modifying other campaign materials or content"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
